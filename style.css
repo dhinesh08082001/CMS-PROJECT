@@ -1,0 +1,55 @@
+Reset */
+* { box-sizing: border-box; }
+body {
+font-family: Arial, Helvetica, sans-serif;
+margin: 0;
+background: #f7f9fc;
+color: #222;
+}
+header {
+background: #0056b3;
+color: white;
+padding: 12px 20px;
+display: flex;
+align-items: center;
+justify-content: space-between;
+}
+header h1 { margin: 0; font-size: 20px; }
+nav { display: flex; align-items: center; gap: 12px; }
+nav a { color: white; text-decoration: none; }
+nav a:hover { text-decoration: underline; }
+nav button.small-btn { background: #ff6b6b; border: none; padding: 6px 10px; border-radius: 6px; cursor: pointer; }
+
+
+.hero { padding: 40px 20px; text-align: center; background: linear-gradient(90deg,#007bff,#00bfff); color: white; }
+.hero h2 { margin: 0 0 10px; }
+.hero-actions { margin-top: 15px; }
+
+
+.features { display: flex; gap: 12px; padding: 20px; justify-content: center; flex-wrap: wrap; }
+.card { background: white; padding: 16px; border-radius: 8px; width: 220px; box-shadow: 0 4px 12px rgba(0,0,0,0.06); }
+
+
+.form-section { width: 90%; max-width: 480px; margin: 20px auto; background: white; padding: 20px; border-radius: 10px; box-shadow: 0 4px 12px rgba(0,0,0,0.06); }
+.form-section h2 { text-align: center; color: #0056b3; }
+label { display: block; margin-top: 10px; }
+input, select, textarea { width: 100%; padding: 8px; margin-top: 6px; border-radius: 6px; border: 1px solid #ccc; }
+button { margin-top: 12px; background: #0056b3; color: white; border: none; padding: 10px 14px; border-radius: 6px; cursor: pointer; }
+button:hover { background: #004080; }
+
+
+.table-section { width: 95%; max-width: 1000px; margin: 20px auto; background: white; padding: 12px; border-radius: 10px; box-shadow: 0 4px 12px rgba(0,0,0,0.06); }
+table { width: 100%; border-collapse: collapse; }
+th, td { padding: 10px 8px; text-align: left; border-bottom: 1px solid #eee; }
+.action-btn { background: #ffc107; border: none; padding: 6px 8px; border-radius: 6px; cursor: pointer; }
+.action-btn.danger { background: #ff6b6b; color: white; }
+
+
+footer { text-align: center; padding: 12px; background: #0056b3; color: white; margin-top: 20px; }
+
+
+/* Responsive */
+@media (max-width: 700px) {
+header { flex-direction: column; gap: 8px; align-items: flex-start; }
+.features { flex-direction: column; align-items: center; }
+}

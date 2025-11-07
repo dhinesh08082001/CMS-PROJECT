@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CMS Login</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<h1>Complaint Management System</h1>
+</header>
+
+
+<section class="form-section">
+<h2>Login</h2>
+<form id="loginForm">
+<label>Username:</label>
+<input type="text" id="username" placeholder="Enter username" required>
+
+
+<label>Password:</label>
+<input type="password" id="password" placeholder="Enter password" required>
+
+
+<label>User Type:</label>
+<select id="userType">
+<option value="admin">Admin</option>
+<option value="user">User</option>
+</select>
+
+
+<button type="submit">Login</button>
+</form>
+
+
+<p id="loginMsg"></p>
+
+
+<div class="signup-link">
+<p>Don’t have an account? <a href="register.html">Register here</a></p>
+</div>
+</section>
+
+
+<footer>
+<p>© 2025 Complaint Management System | Developed by Vikram</p>
+</footer>
+
+
+<script src="script.js"></script>
+</body>
+</html>

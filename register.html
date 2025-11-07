@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Register Complaint</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<h1>Register Complaint</h1>
+<nav>
+<a href="index.html">Home</a>
+<a href="view-complaints.html">View Complaints</a>
+<a href="track-complaint.html">Track Complaint</a>
+<a href="login.html">Login</a>
+</nav>
+</header>
+
+
+<section class="form-section">
+<form id="complaintForm">
+<label>Name:</label>
+<input type="text" id="name" required>
+
+
+<label>Email:</label>
+<input type="email" id="email" required>
+
+
+<label>Complaint Type:</label>
+<select id="type">
+<option value="service">Service Issue</option>
+<option value="billing">Billing Problem</option>
+<option value="technical">Technical Issue</option>
+<option value="other">Other</option>
+</select>
+
+
+<label>Description:</label>
+<textarea id="description" rows="4" required></textarea>
+
+
+<button type="submit">Submit Complaint</button>
+</form>
+<p id="msg"></p>
+</section>
+
+
+<script src="script.js"></script>
+</body>
+</html>
